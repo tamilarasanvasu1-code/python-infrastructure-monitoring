@@ -33,6 +33,7 @@ pipeline {
         stage('Test') {
             steps {
                 bat '.venv\\Scripts\\python.exe -m pip check'
+                bat '.venv\\Scripts\\python.exe -m pytest -v'
             }
         }
     }
